@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(#667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  background: #fff;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 400px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+.todo-controls {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.todo-controls input {
+  flex: 1;
+  padding: 8px;
+  border: 1px solid #ccc;
+}
+
+.todo-controls button {
+  padding: 8px 12px;
+  border: none;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+#message {
+  font-size: 14px;
+  color: red;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#todoList {
+  list-style: none;
+}
+
+#todoList li {
+  background: #f9f9f9;
+  padding: 8px;
+  margin-bottom: 8px;
+  border: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-text {
+  flex: 1;
+  margin-right: 10px;
+}
+
+.actions button {
+  padding: 5px 8px;
+  margin-left: 5px;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+.editBtn {
+  background: orange;
+}
+
+.deleteBtn {
+  background: red;
+}
+
+.clearAll {
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px;
+  background: crimson;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
